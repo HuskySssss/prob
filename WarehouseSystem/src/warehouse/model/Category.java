@@ -17,22 +17,22 @@ public class Category{
 
     }
 
-    private void setId(int id){
+    public void setId(int id){
         this.id = id;
     }
-    private void setDescription(String description){
+    public void setDescription(String description){
         this.description = description;
     }
-    private void setName(String name){
+    public void setName(String name){
         this.name = name;
     }
-    private int getId(){
+    public int getId(){
         return id;
     }
-    private String getName(){
+    public String getName(){
         return name;
     }
-    private String getDescription(){
+    public String getDescription(){
         return description;
     }
 
